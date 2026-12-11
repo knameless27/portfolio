@@ -1,0 +1,57 @@
+name: Build, Validate & Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate (no-build static site)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # This portfolio is a zero-dependency static site: validation is the build gate.
+      - name: Syntax-check JavaScript
+        run: |
+          node --check js/i18n.js
+          node --check js/main.js
+      - name: Run content/i18n/SEO validation
+        run: node scripts/validate.cjs
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # One-time repo setting (see README): Settings → Pages → Source = "GitHub Actions".
+      - uses: actions/configure-pages@v5
+      - name: Assemble production artifact
+        run: |
+          mkdir -p _site/assets _site/js
+          cp index.html CNAME _site/
+          cp -r assets/. _site/assets/
+          cp -r js/. _site/js/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

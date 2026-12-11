@@ -1,298 +1,334 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Front-end Developer skilled in Vue, React, Nest, Laravel, and Docker. Committed to enhancing user experiences and driving innovation. Expertise in UI/UX design, component development, and third-party API integration. Explore my work and see how I've contributed to the success of projects in medical software, logistics, and more!">
-  <title>Knameless</title>
-  <link rel="stylesheet" href="./assets/styles.css" />
-  <link rel="icon" href="assets/moon.ico" type="image/x-icon">
-</head>
+  <title>Andrés Gonzalez — Desarrollo de Software a Medida en Colombia</title>
+  <meta name="description" content="Andrés Camilo Gonzalez: desarrollo de software a medida, sistemas empresariales, aplicaciones web, APIs e integraciones con Vue.js y .NET 8. Basado en Neiva, Colombia." />
+  <meta name="keywords" content="desarrollo de software a medida, software developer Colombia, desarrollo de aplicaciones web, sistemas empresariales, automatización de procesos, API development, .NET 8, Vue.js" />
+  <meta name="author" content="Andrés Camilo Gonzalez" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0d12" />
+  <link rel="canonical" href="https://knameless.ca/" />
 
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Andrés Gonzalez — Software a Medida" />
+  <meta property="og:title" content="Andrés Gonzalez — Desarrollo de Software a Medida" />
+  <meta property="og:description" content="Diseño y desarrollo soluciones digitales a medida para empresas: sistemas de gestión, aplicaciones web, APIs y automatización." />
+  <meta property="og:url" content="https://knameless.ca/" />
+  <meta property="og:image" content="https://knameless.ca/assets/me.webp" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Andrés Gonzalez — Desarrollo de Software a Medida" />
+  <meta name="twitter:description" content="Soluciones de software a medida para empresas: sistemas de gestión, aplicaciones web, APIs y automatización con Vue.js y .NET 8." />
+  <meta name="twitter:image" content="https://knameless.ca/assets/me.webp" />
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Andrés Camilo Gonzalez — Desarrollo de Software a Medida",
+    "url": "https://knameless.ca/",
+    "image": "https://knameless.ca/assets/me.webp",
+    "email": "andresgvelasquezdev@gmail.com",
+    "telephone": "+57 314 2093286",
+    "address": { "@type": "PostalAddress", "addressLocality": "Neiva", "addressCountry": "CO" },
+    "areaServed": ["Colombia", "United States"],
+    "knowsAbout": ["Custom Software Development", "Vue.js", ".NET 8", "REST APIs", "Business Management Systems", "Process Automation", "Dashboards"],
+    "sameAs": [
+      "https://www.linkedin.com/in/acgv22",
+      "https://github.com/knameless27"
+    ]
+  }
+  </script>
+</head>
 <body>
-  <div id="dynamic-background" class="pointer-events-none fixed inset-0 z-30 transition duration-300 lg:absolute"></div>
-  <div class="content">
-    <div class="home">
-      <div class="me-responsive">
-        <img src="assets/me.webp" alt="photo of Andres" width="auto" height="auto">
-      </div>
-      <section class="home-text">
-        <h1 class="title-home">Andres Gonzalez</h1>
-        <h3 class="sub-title">
-          Senior Frontend Engineer
-        </h3>
-        <p class="sub-text">
-          I build pixel-perfect, engaging, and accessible digital experiences.
-        </p>
-      </section>
-      <nav class="nav-list">
-        <ul>
-          <li>
-            <a class="nav-anchor" href="#about">
-              <span class="nav-line"></span>
-              <span class="text-nav">About</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-anchor" href="#experience">
-              <span class="nav-line"></span>
-              <span class="text-nav">Experience</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-anchor" href="#skills">
-              <span class="nav-line"></span>
-              <span class="text-nav">Skills</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-anchor" href="#studies">
-              <span class="nav-line"></span>
-              <span class="text-nav">Studies</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-anchor" href="#projects">
-              <span class="nav-line"></span>
-              <span class="text-nav">Projects</span>
-            </a>
-          </li>
-          <li>
-            <a class="nav-anchor" href="#contact">
-              <span class="nav-line"></span>
-              <span class="text-nav">Contact me</span>
-            </a>
-          </li>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido principal</a>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Andrés Gonzalez — Inicio">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span class="brand-text">
+          <span class="brand-name">Andrés Gonzalez</span>
+          <span class="brand-sub" data-i18n="brand.sub">Software a medida</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Principal" data-i18n-aria="nav.aria">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" data-i18n="nav.home">Inicio</a></li>
+          <li><a class="nav-link" href="#services" data-i18n="nav.services">Servicios</a></li>
+          <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contacto</a></li>
         </ul>
       </nav>
-      <section class="footer-icons">
-        <a target="_blank" href="https://github.com/knameless27" aria-label="Github">
-          <button class="btn" aria-label="Github">
-            <svg width="40" height="50" fill="rgb(221, 220, 220)" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1"
-              viewBox="0 0 24 24" id="github">
-              <path
-                d="M12,2.2467A10.00042,10.00042,0,0,0,8.83752,21.73419c.5.08752.6875-.21247.6875-.475,0-.23749-.01251-1.025-.01251-1.86249C7,19.85919,6.35,18.78423,6.15,18.22173A3.636,3.636,0,0,0,5.125,16.8092c-.35-.1875-.85-.65-.01251-.66248A2.00117,2.00117,0,0,1,6.65,17.17169a2.13742,2.13742,0,0,0,2.91248.825A2.10376,2.10376,0,0,1,10.2,16.65923c-2.225-.25-4.55-1.11254-4.55-4.9375a3.89187,3.89187,0,0,1,1.025-2.6875,3.59373,3.59373,0,0,1,.1-2.65s.83747-.26251,2.75,1.025a9.42747,9.42747,0,0,1,5,0c1.91248-1.3,2.75-1.025,2.75-1.025a3.59323,3.59323,0,0,1,.1,2.65,3.869,3.869,0,0,1,1.025,2.6875c0,3.83747-2.33752,4.6875-4.5625,4.9375a2.36814,2.36814,0,0,1,.675,1.85c0,1.33752-.01251,2.41248-.01251,2.75,0,.26251.1875.575.6875.475A10.0053,10.0053,0,0,0,12,2.2467Z">
-              </path>
-            </svg>
-          </button>
-        </a>
-        <a target="_blank" aria-label="Linkedin"
-          href="https://www.linkedin.com/in/andres-camilo-gonzalez-velasquez-658888210/">
-          <button class="btn" aria-label="Linkedin">
-            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="rgb(221, 220, 220)"
-              height="50" width="40" version="1.1" id="Capa_1" viewBox="0 0 45.959 45.959" xml:space="preserve">
-              <g>
-                <g>
-                  <path
-                    d="M5.392,0.492C2.268,0.492,0,2.647,0,5.614c0,2.966,2.223,5.119,5.284,5.119c1.588,0,2.956-0.515,3.957-1.489    c0.96-0.935,1.489-2.224,1.488-3.653C10.659,2.589,8.464,0.492,5.392,0.492z M7.847,7.811C7.227,8.414,6.34,8.733,5.284,8.733    C3.351,8.733,2,7.451,2,5.614c0-1.867,1.363-3.122,3.392-3.122c1.983,0,3.293,1.235,3.338,3.123    C8.729,6.477,8.416,7.256,7.847,7.811z" />
-                  <path d="M0.959,45.467h8.988V12.422H0.959V45.467z M2.959,14.422h4.988v29.044H2.959V14.422z" />
-                  <path
-                    d="M33.648,12.422c-4.168,0-6.72,1.439-8.198,2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748,0.303-2.301,0.493-2.711    c1.203-2.591,2.826-2.591,5.284-2.591c2.831,0,5.223,2.655,5.223,5.797v16.874h10v-18.67    C45.959,16.92,39.577,12.422,33.648,12.422z M43.959,43.467h-6V28.593c0-4.227-3.308-7.797-7.223-7.797    c-2.512,0-5.358,0-7.099,3.75c-0.359,0.775-0.679,2.632-0.679,3.553v15.368H17V14.422h6.36l0.408,4.044h1.639l0.293-0.473    c0.667-1.074,2.776-3.572,7.948-3.572c4.966,0,10.311,3.872,10.311,12.374V43.467z" />
-                </g>
-              </g>
-            </svg>
-          </button>
-        </a>
-      </section>
-    </div>
-    <main class="full-content">
-      <div class="me">
-        <img src="assets/me.webp" alt="photo of Andres" width="auto" height="auto">
-      </div>
-      <section id="about" class="item-section">
-        <h2>About me</h2>
-        <p>Back in 2016, I delved into the world of coding by creating small games and optimizing my computer using .bat
-          scripts. My journey in the tech industry started as a frontend developer with Vue at a company in Spain. From
-          there, I moved on to
-          Cootranshuila, a transportation company, where I developed operational software.
-        </p>
-        <p>
-          Later, I joined Tu Clinica
-          Hispana, a healthcare company with multiple clinics across the United States, followed by Noble Medical Group,
-          also in the healthcare sector with <b>clinics throughout the U.S</b>.
-        </p>
-        <p>
-          My main passion lies in building accessible and aesthetically pleasing user interfaces, which I've honed
-          further during my time at <b>Cootranshuila</b>, where I focus on creating software that strikes the perfect
-          balance
-          between
-          <b>design and engineering</b>.
-        </p>
-        <p>
-          Outside of work, you can find me in the middle of the woods, indulging in manga, or exploring new worlds in
-          games like
-          Katana Zero. Balancing my tech career with personal interests keeps me <b>motivated and inspired</b>.
-        </p>
-      </section>
-      <section id="experience" class="item-section">
-        <h2>Experience</h2>
-        <a href="https://clinicavirgenguadalupe.com" target="_blank" class="job-text-present">
-          <p class="date">2024 - Present</p>
-          <div>
-            <p class="experience-subtitle">
-              Front-end Developer, Clinica Virgen Guadalupe
-            </p>
-            <p>
-              In my role at Clinica Virgen GuadalupeI developed a comprehensive financial monitoring system that
-              significantly boosted staff efficiency at the clinic. Leading the front-end development of the Clinic360
-              software, I integrated advanced functionalities and optimized web services using Vue, Laravel, and Python.
-            </p>
-            <section class="badges">
-              <div class="badge">
-                Laravel
-              </div>
-              <div class="badge">
-                Vue.Js
-              </div>
-              <div class="badge">
-                Python
-              </div>
-            </section>
-          </div>
-        </a>
-        <a href="https://tuclinicahispanafamiliar.com/" target="_blank" class="job-text">
-          <p class="date">2023 - 2024</p>
-          <div>
-            <p class="experience-subtitle">
-              Front-end Developer, Tu clinica Hispana Familiar
-            </p>
-            <p>
-              In my role at Tu Clinica Hispana, I enhanced staff efficiency by 40% through the development of a
-              comprehensive
-              financial monitoring system.
-              Leading the front-end development of the Eye Clinic software, I integrated
-              advanced
-              functionalities and optimized web services using Vue and Laravel.
-            </p>
-            <section class="badges">
-              <div class="badge">
-                Laravel
-              </div>
-              <div class="badge">
-                Vue.Js
-              </div>
-              <div class="badge">
-                React
-              </div>
-              <div class="badge">
-                Docker
-              </div>
-            </section>
-          </div>
-        </a>
-        <a href="https://www.cootranshuila.com/" target="_blank" class="job-text">
-          <p class="date">2020 - 2023</p>
-          <div>
-            <p class="experience-subtitle">
-              Front-end Developer, Cootranshuila
-            </p>
-            <p>
-              At Cootranshuila, I was at the forefront of developing Hermes, a logistics and accounting software, where
-              I
-              utilized Vue, React, and Laravel to elevate user experience and interface design. My efforts led to an
-              impressive
-              150% increase in revenue by eliminating the need for external platform commissions.
-            </p>
-            <section class="badges">
-              <div class="badge">
-                Laravel
-              </div>
-              <div class="badge">
-                Vue.js
-              </div>
-              <div class="badge">
-                Figma
-              </div>
-              <div class="badge">
-                React
-              </div>
-            </section>
-          </div>
-        </a>
-      </section>
-      <section id="skills" class="item-section">
-        <h2>Skills</h2>
-        <section class="layout-skills">
-          <section id="badges-skills" class="badges-skills">
-          </section>
-        </section>
-      </section>
-      <section id="studies" class="item-section">
-        <h2>Studies</h2>
-        <p>
-          I am a Certified <b>Vue Developer</b> trained directly by the creators of the technology, showcasing my
-          expertise in
-          building interactive and dynamic web applications.
-        </p>
-        <p>
-          Additionally, I have a strong background in software
-          development acquired at Universidad Surcolombiana, where I gained fundamental <b>knowledge in design and
-            programming.</b>
-        </p>
-        <p>To complement my profile, I have completed a Python course offered by <b>MIT</b>, expanding my skills in
-          developing innovative technological solutions.
-        </p>
-      </section>
-      <section id="projects" class="item-section">
-        <h2>Projects</h2>
-        <div class="list-projects" id="list">
-        </div>
-      </section>
-      <section id="contact" class="item-section">
-        <h2>Contact me</h2>
-        <div class="contact-item ">
-          <div class="form__group field">
-            <input type="text" class="form__field" placeholder="Subject!" id="subject">
-            <label class="form__label">Subject!</label>
-          </div>
-          <div class="form__group field">
-            <textarea id="body" type="text" class="form__field" placeholder="Write your email here!"
-              required=""></textarea>
-            <label class="form__label">Write your email here!</label>
-          </div>
-          <button class="button-pj" id="sendEmail" aria-label="Send email">Send email!</button>
-          <p style="margin-top: 10%;">
-            Or write to my email: <b>Andresgvelasquezdev@gmail.com</b>
-          </p>
-          <div class="container-items">
-            <a target="_blank" aria-label="Github" href="https://github.com/knameless27">
-              <button class="btn" aria-label="Github">
-                <svg width="40" height="50" fill="rgb(221, 220, 220)" xmlns="http://www.w3.org/2000/svg"
-                  data-name="Layer 1" viewBox="0 0 24 24" id="github">
-                  <path
-                    d="M12,2.2467A10.00042,10.00042,0,0,0,8.83752,21.73419c.5.08752.6875-.21247.6875-.475,0-.23749-.01251-1.025-.01251-1.86249C7,19.85919,6.35,18.78423,6.15,18.22173A3.636,3.636,0,0,0,5.125,16.8092c-.35-.1875-.85-.65-.01251-.66248A2.00117,2.00117,0,0,1,6.65,17.17169a2.13742,2.13742,0,0,0,2.91248.825A2.10376,2.10376,0,0,1,10.2,16.65923c-2.225-.25-4.55-1.11254-4.55-4.9375a3.89187,3.89187,0,0,1,1.025-2.6875,3.59373,3.59373,0,0,1,.1-2.65s.83747-.26251,2.75,1.025a9.42747,9.42747,0,0,1,5,0c1.91248-1.3,2.75-1.025,2.75-1.025a3.59323,3.59323,0,0,1,.1,2.65,3.869,3.869,0,0,1,1.025,2.6875c0,3.83747-2.33752,4.6875-4.5625,4.9375a2.36814,2.36814,0,0,1,.675,1.85c0,1.33752-.01251,2.41248-.01251,2.75,0,.26251.1875.575.6875.475A10.0053,10.0053,0,0,0,12,2.2467Z">
-                  </path>
-                </svg>
-              </button>
-            </a>
-            <a target="_blank" aria-label="linkedin"
-              href="https://www.linkedin.com/in/andres-camilo-gonzalez-velasquez-658888210/">
-              <button class="btn" aria-label="Linkedin">
-                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-                  fill="rgb(221, 220, 220)" height="50" width="40" version="1.1" id="Capa_1" viewBox="0 0 45.959 45.959"
-                  xml:space="preserve">
-                  <g>
-                    <g>
-                      <path
-                        d="M5.392,0.492C2.268,0.492,0,2.647,0,5.614c0,2.966,2.223,5.119,5.284,5.119c1.588,0,2.956-0.515,3.957-1.489    c0.96-0.935,1.489-2.224,1.488-3.653C10.659,2.589,8.464,0.492,5.392,0.492z M7.847,7.811C7.227,8.414,6.34,8.733,5.284,8.733    C3.351,8.733,2,7.451,2,5.614c0-1.867,1.363-3.122,3.392-3.122c1.983,0,3.293,1.235,3.338,3.123    C8.729,6.477,8.416,7.256,7.847,7.811z" />
-                      <path d="M0.959,45.467h8.988V12.422H0.959V45.467z M2.959,14.422h4.988v29.044H2.959V14.422z" />
-                      <path
-                        d="M33.648,12.422c-4.168,0-6.72,1.439-8.198,2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748,0.303-2.301,0.493-2.711    c1.203-2.591,2.826-2.591,5.284-2.591c2.831,0,5.223,2.655,5.223,5.797v16.874h10v-18.67    C45.959,16.92,39.577,12.422,33.648,12.422z M43.959,43.467h-6V28.593c0-4.227-3.308-7.797-7.223-7.797    c-2.512,0-5.358,0-7.099,3.75c-0.359,0.775-0.679,2.632-0.679,3.553v15.368H17V14.422h6.36l0.408,4.044h1.639l0.293-0.473    c0.667-1.074,2.776-3.572,7.948-3.572c4.966,0,10.311,3.872,10.311,12.374V43.467z" />
-                    </g>
-                  </g>
-                </svg>
-              </button>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-    <p class="footer">By Knameless.</p>
-  </div>
-  <script src="./js/data.js"></script>
-  <script src="./js/main.js"></script>
-</body>
 
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-cta" href="#contact" data-i18n="nav.cta">Hablemos</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menú" data-i18n-aria="nav.menu.open">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Móvil" data-i18n-aria="nav.ariaMobile" hidden>
+      <ul>
+        <li><a class="nav-link" href="#home" data-i18n="nav.home">Inicio</a></li>
+        <li><a class="nav-link" href="#services" data-i18n="nav.services">Servicios</a></li>
+        <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+        <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+      <a class="btn btn-primary" href="#contact" data-i18n="nav.cta">Hablemos</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Desarrollo de software a medida</span></p>
+          <h1><span data-i18n="hero.titleA">Transformo ideas y procesos en</span> <span class="accent" data-i18n="hero.titleB">software que impulsa negocios.</span></h1>
+          <p class="hero-lead" data-i18n="hero.lead">Diseño y desarrollo soluciones digitales a medida para empresas que quieren optimizar sus procesos, automatizar tareas y crecer con tecnología.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#contact" data-i18n="hero.ctaPrimary">Hablemos de tu proyecto</a>
+            <a class="btn btn-ghost" href="#projects" data-i18n="hero.ctaSecondary">Explorar proyectos</a>
+          </div>
+          <ul class="hero-points">
+            <li><span data-i18n="hero.point1">Más de 5 años construyendo software empresarial</span></li>
+            <li><span data-i18n="hero.point2">Experiencia en salud, logística y contabilidad</span></li>
+            <li><span data-i18n="hero.point3">Frontend y backend: Vue.js + .NET 8</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal" aria-hidden="false">
+          <div class="hero-photo">
+            <img src="./assets/me.webp" width="443" height="915" alt="Andrés Camilo Gonzalez" data-i18n-alt="hero.photoAlt" fetchpriority="high" />
+            <span class="hero-badge" data-i18n="hero.badge">+5 años de experiencia</span>
+          </div>
+          <div class="hero-diagram">
+            <p class="diagram-title" data-i18n="hero.diagramTitle">Arquitectura de punta a punta</p>
+            <svg class="arch-svg" viewBox="0 0 340 92" role="img" aria-label="Diagrama: interfaz Vue conectada a API .NET 8 y base de datos SQL Server" data-i18n-aria="hero.diagramLabel">
+              <line x1="104" y1="46" x2="132" y2="46" class="arch-line" />
+              <line x1="208" y1="46" x2="236" y2="46" class="arch-line" />
+              <rect x="8" y="26" width="96" height="40" rx="9" class="arch-node arch-node-accent" />
+              <text x="56" y="44" text-anchor="middle" class="arch-text">Vue.js · React</text>
+              <text x="56" y="59" text-anchor="middle" class="arch-sub" data-i18n="hero.diagFrontend">Interfaces</text>
+              <rect x="132" y="26" width="76" height="40" rx="9" class="arch-node" />
+              <text x="170" y="44" text-anchor="middle" class="arch-text">.NET 8 API</text>
+              <text x="170" y="59" text-anchor="middle" class="arch-sub" data-i18n="hero.diagBackend">Servicios REST</text>
+              <rect x="236" y="26" width="96" height="40" rx="9" class="arch-node" />
+              <text x="284" y="44" text-anchor="middle" class="arch-text">SQL Server</text>
+              <text x="284" y="59" text-anchor="middle" class="arch-sub" data-i18n="hero.diagData">Datos</text>
+            </svg>
+            <ul class="diagram-meta">
+              <li><span data-i18n="hero.metaLocation">Neiva, Colombia</span></li>
+              <li><span data-i18n="hero.metaRemote">Trabajo remoto con clientes en EE. UU.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="stats reveal">
+          <div class="stat"><dt data-i18n="stats.yearsLabel">Años de experiencia</dt><dd>+5</dd></div>
+          <div class="stat"><dt data-i18n="stats.industriesLabel">Sectores</dt><dd data-i18n="stats.industries">Salud · Logística · Contabilidad</dd></div>
+          <div class="stat"><dt data-i18n="stats.stackLabel">Stack principal</dt><dd>Vue.js · .NET 8</dd></div>
+          <div class="stat"><dt data-i18n="stats.focusLabel">Enfoque</dt><dd data-i18n="stats.focus">Software empresarial a medida</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="services.kicker">Servicios</p>
+          <h2 id="servicesTitle" data-i18n="services.title">Lo que puedo construir para tu negocio</h2>
+          <p class="section-lead" data-i18n="services.lead">Soluciones completas, de la interfaz al backend: diseñadas alrededor de tus procesos reales, no de plantillas genéricas.</p>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+        <noscript><p class="noscript-note" data-i18n="noscript.services">Activa JavaScript para ver los servicios en detalle o escríbeme directamente a andresgvelasquezdev@gmail.com.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="experience.kicker">Experiencia</p>
+          <h2 id="experienceTitle" data-i18n="experience.title">Trayectoria profesional</h2>
+          <p class="section-lead" data-i18n="experience.lead">Más de cinco años desarrollando software para operaciones reales: gestión clínica, finanzas, logística y contabilidad.</p>
+        </div>
+        <ol class="timeline" id="experienceTimeline"></ol>
+        <noscript><p class="noscript-note">Clínica Virgen Guadalupe (2024–hoy) · Tu Clínica Hispana (2023–2024) · Cootranshuila (2020–2023)</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="projects.kicker">Proyectos seleccionados</p>
+          <h2 id="projectsTitle" data-i18n="projects.title">Tipos de solución que he construido</h2>
+          <p class="section-lead" data-i18n="projects.lead">Cada proyecto parte de un problema operativo concreto. Estas categorías reflejan trabajo real en salud, logística y finanzas.</p>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+        <p class="visual-note reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <span data-i18n="projects.note">Las ilustraciones de esta sección son representaciones abstractas de las categorías de software, no capturas de productos reales ni material confidencial de empleadores anteriores.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== STACK ===================== -->
+    <section class="section section-alt" id="stack" aria-labelledby="stackTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="stack.kicker">Tecnología</p>
+          <h2 id="stackTitle" data-i18n="stack.title">Stack técnico</h2>
+          <p class="section-lead" data-i18n="stack.lead">Herramientas reales y probadas en producción, elegidas según el problema — no por moda.</p>
+        </div>
+        <div class="stack-grid" id="stackGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="kicker" data-i18n="contact.kicker">Contacto</p>
+          <h2 id="contactTitle" data-i18n="contact.title">¿Tienes un proceso que necesita una mejor solución?</h2>
+          <p class="section-lead" data-i18n="contact.lead">Cuéntame qué necesita tu negocio. Podemos construir una solución a medida que se adapte a tus objetivos.</p>
+
+          <ul class="contact-channels">
+            <li>
+              <a class="channel" href="mailto:andresgvelasquezdev@gmail.com">
+                <span class="channel-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                <span><strong data-i18n="contact.emailLabel">Correo</strong><small>andresgvelasquezdev@gmail.com</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel" href="https://wa.me/573142093286" target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+                <span><strong>WhatsApp</strong><small>+57 314 2093286</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel" href="tel:+573142093286">
+                <span class="channel-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <span><strong data-i18n="contact.phoneLabel">Teléfono</strong><small>+57 314 2093286</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel" href="https://www.linkedin.com/in/acgv22" target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 45.959 45.959" fill="currentColor"><path d="M5.392 0.492C2.268 0.492 0 2.647 0 5.614c0 2.966 2.223 5.119 5.284 5.119 1.588 0 2.956-0.515 3.957-1.489C10.2 4.247 10.201 2.53 9.348 1.236 8.475-.088 6.994.492 5.392.492zM0.959 45.467h8.988V12.422H0.959V45.467zM33.648 12.422c-4.168 0-6.72 1.439-8.198 2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748 0.303-2.301 0.493-2.711 1.203-2.591 2.826-2.591 5.284-2.591 2.831 0 5.223 2.655 5.223 5.797v16.874h10v-18.67C45.959 16.92 39.577 12.422 33.648 12.422z"/></svg></span>
+                <span><strong>LinkedIn</strong><small>linkedin.com/in/acgv22</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel" href="https://github.com/knameless27" target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2467A10.0004 10.0004 0 0 0 8.8375 21.7342c.5.0875.6875-.2125.6875-.475 0-.2375-.0125-1.025-.0125-1.8625C7 19.8592 6.35 18.7842 6.15 18.2217A3.636 3.636 0 0 0 5.125 16.8092c-.35-.1875-.85-.65-.0125-.6625A2.0012 2.0012 0 0 1 6.65 17.1717a2.1374 2.1374 0 0 0 2.9125.825A2.1038 2.1038 0 0 1 10.2 16.6592c-2.225-.25-4.55-1.1125-4.55-4.9375a3.8919 3.8919 0 0 1 1.025-2.6875 3.5937 3.5937 0 0 1 .1-2.65s.8375-.2625 2.75 1.025a9.4275 9.4275 0 0 1 5 0c1.9125-1.3 2.75-1.025 2.75-1.025a3.5932 3.5932 0 0 1 .1 2.65 3.869 3.869 0 0 1 1.025 2.6875c0 3.8375-2.3375 4.6875-4.5625 4.9375a2.3681 2.3681 0 0 1 .675 1.85c0 1.3375-.0125 2.4125-.0125 2.75 0 .2625.1875.575.6875.475A10.0053 10.0053 0 0 0 12 2.2467Z"/></svg></span>
+                <span><strong>GitHub</strong><small>github.com/knameless27</small></span>
+              </a>
+            </li>
+          </ul>
+          <p class="contact-location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-i18n="contact.location">Neiva, Colombia — trabajo remoto para clientes en Colombia y EE. UU.</span>
+          </p>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3 data-i18n="form.title">Cuéntame tu proyecto</h3>
+          <p class="form-note" data-i18n="form.note">Al enviar, se abrirá tu aplicación de correo o WhatsApp con el mensaje listo. Este sitio no almacena ni envía datos por un servidor propio.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fName" data-i18n="form.name">Nombre *</label>
+              <input id="fName" name="name" type="text" autocomplete="name" required data-i18n-ph="form.namePh" placeholder="Tu nombre" aria-describedby="errName" />
+              <p class="field-error" id="errName" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="fEmail" data-i18n="form.email">Correo electrónico *</label>
+              <input id="fEmail" name="email" type="email" autocomplete="email" required placeholder="tu@empresa.com" aria-describedby="errEmail" />
+              <p class="field-error" id="errEmail" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fCompany" data-i18n="form.company">Empresa (opcional)</label>
+              <input id="fCompany" name="company" type="text" autocomplete="organization" data-i18n-ph="form.companyPh" placeholder="Nombre de tu empresa" />
+            </div>
+            <div class="field">
+              <label for="fType" data-i18n="form.type">Tipo de proyecto *</label>
+              <select id="fType" name="type" required aria-describedby="errType"></select>
+              <p class="field-error" id="errType" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fMessage" data-i18n="form.message">¿Qué necesita tu negocio? *</label>
+            <textarea id="fMessage" name="message" rows="5" required data-i18n-ph="form.messagePh" placeholder="Describe brevemente el proceso, sistema o problema que quieres resolver…" aria-describedby="errMessage"></textarea>
+            <p class="field-error" id="errMessage" role="alert" hidden></p>
+          </div>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitEmail" data-i18n="form.submitEmail">Enviar por correo</button>
+            <button type="button" class="btn btn-ghost" id="submitWhatsapp" data-i18n="form.submitWhatsapp">Enviar por WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Andrés Gonzalez">
+          <span class="brand-mark" aria-hidden="true">AG</span>
+          <span class="brand-text"><span class="brand-name">Andrés Camilo Gonzalez</span><span class="brand-sub" data-i18n="footer.tagline">Software a medida para impulsar negocios</span></span>
+        </a>
+        <ul class="socials">
+          <li><a href="https://github.com/knameless27" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-i18n-aria="social.github"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2467A10.0004 10.0004 0 0 0 8.8375 21.7342c.5.0875.6875-.2125.6875-.475 0-.2375-.0125-1.025-.0125-1.8625C7 19.8592 6.35 18.7842 6.15 18.2217A3.636 3.636 0 0 0 5.125 16.8092c-.35-.1875-.85-.65-.0125-.6625A2.0012 2.0012 0 0 1 6.65 17.1717a2.1374 2.1374 0 0 0 2.9125.825A2.1038 2.1038 0 0 1 10.2 16.6592c-2.225-.25-4.55-1.1125-4.55-4.9375a3.8919 3.8919 0 0 1 1.025-2.6875 3.5937 3.5937 0 0 1 .1-2.65s.8375-.2625 2.75 1.025a9.4275 9.4275 0 0 1 5 0c1.9125-1.3 2.75-1.025 2.75-1.025a3.5932 3.5932 0 0 1 .1 2.65 3.869 3.869 0 0 1 1.025 2.6875c0 3.8375-2.3375 4.6875-4.5625 4.9375a2.3681 2.3681 0 0 1 .675 1.85c0 1.3375-.0125 2.4125-.0125 2.75 0 .2625.1875.575.6875.475A10.0053 10.0053 0 0 0 12 2.2467Z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/acgv22" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 45.959 45.959" fill="currentColor" aria-hidden="true"><path d="M5.392 0.492C2.268 0.492 0 2.647 0 5.614c0 2.966 2.223 5.119 5.284 5.119 1.588 0 2.956-0.515 3.957-1.489C10.2 4.247 10.201 2.53 9.348 1.236 8.475-.088 6.994.492 5.392.492zM0.959 45.467h8.988V12.422H0.959V45.467zM33.648 12.422c-4.168 0-6.72 1.439-8.198 2.792l-0.281-2.792H15v33.044h9.959V28.099c0-0.748 0.303-2.301 0.493-2.711 1.203-2.591 2.826-2.591 5.284-2.591 2.831 0 5.223 2.655 5.223 5.797v16.874h10v-18.67C45.959 16.92 39.577 12.422 33.648 12.422z"/></svg></a></li>
+          <li><a href="mailto:andresgvelasquezdev@gmail.com" aria-label="Email" data-i18n-aria="social.email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+          <li><a href="https://wa.me/573142093286" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a></li>
+        </ul>
+      </div>
+      <nav class="footer-nav" aria-label="Pie de página" data-i18n-aria="nav.ariaFooter">
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="#services" data-i18n="nav.services">Servicios</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Andrés Camilo Gonzalez · <span data-i18n="footer.rights">Neiva, Colombia</span></p>
+      <p data-i18n="footer.built">Desarrollo de software a medida · Sistemas empresariales · Aplicaciones web</p>
+    </div>
+  </footer>
+
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
 </html>
